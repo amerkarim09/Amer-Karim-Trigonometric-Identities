@@ -29,8 +29,11 @@
     var d = degrees(angleDeg);
     var s = Math.sin(rad(d));
     var c = Math.cos(rad(d));
-    var cosZero = Math.abs(c) < 1e-12;
-    var sinZero = Math.abs(s) < 1e-12;
+    /* A quarter turn should give exactly zero, not 6.1e-17 left over from the radians conversion. */
+    if (Math.abs(s) < 1e-12) s = 0;
+    if (Math.abs(c) < 1e-12) c = 0;
+    var cosZero = c === 0;
+    var sinZero = s === 0;
     return {
       sin: s,
       cos: c,
