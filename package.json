@@ -1,0 +1,10 @@
+{
+  "name": "amer-karim-trigonometric-identities",
+  "version": "1.0.0",
+  "description": "Trigonometric identities checked numerically in Arabic: both sides for any angle, the double angle in its three forms, and the angles where a ratio is undefined",
+  "main": "lib.js",
+  "scripts": { "test": "node --test" },
+  "keywords": ["maths", "trigonometry", "identities", "double angle", "arabic", "thanawiya"],
+  "author": "Amer Karim",
+  "license": "MIT"
+}
